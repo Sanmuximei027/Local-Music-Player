@@ -1,5 +1,9 @@
 # 本地音乐播放器 (Local Music Player)
 
+<p align="center">
+  <img src=".github/assets/screenshot.png" alt="本地音乐播放器效果图" width="800">
+</p>
+
 一个使用 Python 和 PyQt6 构建的轻量级、现代化的本地音乐播放器。
 
 ## ✨ 特性 (Features)
