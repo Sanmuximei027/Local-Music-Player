@@ -2,3 +2,19 @@ __pycache__/
 *.pyc
 .ruff_cache/
 music_history.json
+
+# Build outputs
+build/
+dist/
+*.spec
+*.lnk
+*.log
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
